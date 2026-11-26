@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1024px; height:1024px; }
+  body {
+    background:#F6F2E9; color:#15130E;
+    font-family: Georgia, 'Noto Serif', serif;
+    padding: 24px 38px 0 38px;
+    overflow:hidden;
+  }
+  .kicker, .dateline, .byline, .foot, .tag {
+    font-family:'Arial Narrow', Arial, sans-serif;
+    text-transform:uppercase; letter-spacing:.14em;
+  }
+  /* dateline row */
+  .dateline {
+    display:flex; justify-content:space-between;
+    font-size:10.5px; color:#4A453B;
+    border-bottom:1px solid #15130E; padding-bottom:5px;
+  }
+  /* masthead */
+  .masthead {
+    font-family:'Noto Serif Display', 'Playfair Display', serif;
+    font-weight:900; text-align:center;
+    font-size:52px; letter-spacing:-0.012em; line-height:1.04;
+    padding:8px 0 7px 0;
+  }
+  .rule-double { border-top:3.5px solid #15130E; border-bottom:1px solid #15130E; height:3px; margin-bottom:12px; }
+  /* lead */
+  .lead-kicker { color:#B02A1E; font-size:12px; font-weight:bold; text-align:center; }
+  .lead-headline {
+    font-family:'Noto Serif Display', serif; font-weight:900;
+    font-size:41px; line-height:1.02; letter-spacing:-0.012em;
+    text-align:center; margin:4px 6px 5px 6px;
+  }
+  .deck {
+    font-style:italic; text-align:center; color:#4A453B;
+    font-size:14.5px; line-height:1.3; margin:0 90px 9px 90px;
+  }
+  .lead-grid { display:flex; gap:16px; }
+  .lead-img-wrap { width:360px; flex:none; }
+  .lead-img-wrap img {
+    width:360px; height:240px; object-fit:cover; display:block;
+    filter:grayscale(1) contrast(1.08);
+  }
+  .caption { font-size:9.5px; color:#4A453B; line-height:1.35; margin-top:4px; font-style:italic; }
+  .lead-body-box { flex:1; height:276px; overflow:hidden; }
+  .byline { font-size:9.5px; color:#4A453B; margin-bottom:5px; letter-spacing:.12em; }
+  .lead-body {
+    font-size:14.5px; line-height:1.55; text-align:justify; hyphens:auto;
+    column-count:2; column-gap:16px;
+  }
+  .lead-body p { margin-bottom:7px; }
+  .lead-body p:first-child::first-letter {
+    color:#B02A1E; font-family:'Noto Serif Display', serif; font-weight:900;
+    font-size:2.6em; float:left; line-height:.82; padding:3px 6px 0 0;
+  }
+  .continued { text-align:right; font-style:italic; font-size:11px; color:#4A453B; }
+  /* stats band */
+  .stats {
+    display:flex; border-top:2px solid #15130E; border-bottom:2px solid #15130E;
+    margin:7px 0 7px 0; padding:4px 0 5px 0;
+  }
+  .stat { flex:1; text-align:center; }
+  .stat + .stat { border-left:1px solid #4A453B; }
+  .stat .n {
+    font-family:'Noto Serif Display', serif; font-weight:900; font-size:28px; line-height:1;
+  }
+  .stat .l {
+    font-family:'Arial Narrow', Arial, sans-serif; font-size:8.5px;
+    letter-spacing:.13em; color:#4A453B; margin-top:3px; text-transform:uppercase;
+  }
+  /* secondaries */
+  .secs { display:flex; gap:14px; }
+  .sec { flex:1; border-top:1px solid #15130E; padding-top:8px; }
+  .sec .kicker { color:#B02A1E; font-size:9px; font-weight:bold; }
+  .sec h3 {
+    font-family:'Noto Serif Display', serif; font-weight:900;
+    font-size:16.5px; line-height:1.22; margin:2px 0 4px 0;
+  }
+  .sec p { font-size:10.5px; line-height:1.38; text-align:justify; hyphens:auto; }
+  /* briefs */
+  .briefs-head {
+    display:flex; align-items:center; gap:10px; margin:6px 0 4px 0;
+  }
+  .briefs-head .t {
+    font-family: Georgia, 'Noto Serif', serif; font-weight:bold; font-size:14.5px; letter-spacing:.05em; line-height:1.3; padding-top:2px;
+  }
+  .briefs-head .line { flex:1; border-top:1px solid #15130E; }
+  .briefs { column-count:2; column-gap:22px; }
+  .brief { font-size:10.4px; line-height:1.36; margin-bottom:5px; text-align:justify; hyphens:auto; break-inside:avoid; }
+  .brief .tag { color:#B02A1E; font-size:9px; font-weight:bold; letter-spacing:.1em; }
+  /* footer */
+  .foot {
+    position:absolute; left:0; right:0; bottom:0; height:26px;
+    background:#15130E; color:#F6F2E9;
+    display:flex; align-items:center; justify-content:center;
+    font-size:9px; letter-spacing:.1em; text-transform:none;
+  }
+</style>
+</head>
+<body>
+  <div class="dateline">
+    <span id="d-vol"></span><span id="d-date"></span><span id="d-ed"></span><span id="d-price"></span>
+  </div>
+  <div class="masthead" id="masthead"></div>
+  <div class="rule-double"></div>
+
+  <div class="lead-kicker kicker" id="lead-kicker"></div>
+  <div class="lead-headline" id="lead-headline"></div>
+  <div class="deck" id="deck"></div>
+
+  <div class="lead-grid">
+    <div class="lead-img-wrap">
+      <img id="lead-img" alt="">
+      <div class="caption" id="caption"></div>
+    </div>
+    <div class="lead-body-box" id="lead-body-box">
+      <div class="byline" id="byline"></div>
+      <div class="lead-body" id="lead-body"></div>
+      <div class="continued" id="continued"></div>
+    </div>
+  </div>
+
+  <div class="stats" id="stats"></div>
+  <div class="secs" id="secs"></div>
+
+  <div class="briefs-head"><span class="t">THE WORLD IN BRIEF</span><span class="line"></span></div>
+  <div class="briefs" id="briefs"></div>
+
+  <div class="foot" id="foot"></div>
+
+<script>
+const D = __DATA__;
+document.getElementById('d-vol').textContent = D.vol;
+document.getElementById('d-date').textContent = D.date_line;
+document.getElementById('d-ed').textContent = D.edition;
+document.getElementById('d-price').textContent = D.price;
+document.getElementById('masthead').textContent = D.masthead;
+document.getElementById('lead-kicker').textContent = D.lead.kicker;
+document.getElementById('lead-headline').textContent = D.lead.headline;
+document.getElementById('deck').textContent = D.lead.deck;
+document.getElementById('lead-img').src = D.lead.image;
+document.getElementById('caption').textContent = D.lead.image_caption;
+document.getElementById('byline').textContent = 'By ' + D.lead.byline.replace(/^By\s+/,'');
+document.getElementById('lead-body').innerHTML =
+  D.lead.body.map(p => '<p>' + p + '</p>').join('');
+document.getElementById('continued').textContent = D.lead.continued;
+document.getElementById('stats').innerHTML = D.stats.map(s =>
+  '<div class="stat"><div class="n">' + s.n + '</div><div class="l">' + s.label + '</div></div>').join('');
+document.getElementById('secs').innerHTML = D.secondaries.map(s =>
+  '<div class="sec"><div class="kicker">' + s.kicker + '</div><h3>' + s.head +
+  '</h3><p>' + s.text + '</p></div>').join('');
+document.getElementById('briefs').innerHTML = D.briefs.map(b =>
+  '<div class="brief"><span class="tag">' + b.tag + ' — </span>' + b.text + '</div>').join('');
+document.getElementById('foot').textContent = D.footer;
+
+/* auto-fit: binary-search lead body size so 'Continued' bottom fills its box;
+   record hard-validation metrics into #metrics for the render script */
+window.addEventListener('load', function(){
+  const body = document.getElementById('lead-body');
+  const box = document.getElementById('lead-body-box');
+  const cont = document.getElementById('continued');
+  function gap(){ return box.getBoundingClientRect().bottom - cont.getBoundingClientRect().bottom; }
+  let lo = 10.5, hi = 16.0, best = null;
+  for (let i = 0; i < 22; i++){
+    const mid = (lo + hi) / 2;
+    body.style.fontSize = mid + 'px';
+    const g = gap();
+    if (g >= 0){ best = {fs: mid, gap: g}; lo = mid; } else { hi = mid; }
+  }
+  if (best) body.style.fontSize = best.fs + 'px';
+  let overflow = 0;
+  document.querySelectorAll('*').forEach(el => {
+    if (el.closest('#lead-body') && el.id !== 'lead-body') return;
+    const d = el.scrollWidth - el.clientWidth;
+    if (d > overflow) overflow = d;
+  });
+  let spill = 0;
+  document.querySelectorAll('body *').forEach(el => {
+    const r = el.getBoundingClientRect();
+    if (r.bottom > spill) spill = r.bottom;
+  });
+  const m = document.createElement('div');
+  m.id = 'metrics'; m.style.display = 'none';
+  m.textContent = JSON.stringify({
+    font: best ? +best.fs.toFixed(2) : -1,
+    gap: best ? +best.gap.toFixed(1) : -999,
+    overflow: overflow,
+    maxBottom: +spill.toFixed(1),
+    briefsBottom: +document.getElementById('briefs').getBoundingClientRect().bottom.toFixed(1)
+  });
+  document.body.appendChild(m);
+});
+</script>
+</body>
+</html>

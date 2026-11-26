@@ -1,0 +1,101 @@
+{
+ "briefs": [
+  {
+   "tag": "LIBYA",
+   "text": "Two Libyan naval officers died Tuesday of wounds from Sunday's Ukrainian sea-drone attack that sank Russia's corvette Merkury at Benghazi; Kyiv used seven drones, at least 10 were wounded."
+  },
+  {
+   "tag": "SAHEL",
+   "text": "A Reuters investigation finds insurgents in Mali, Burkina Faso and Niger flying first-person drones costing a few hundred dollars, erasing the air superiority governments once held."
+  },
+  {
+   "tag": "KOREA",
+   "text": "North Korea declared Switzerland's diplomatic office representative persona non grata, ordered the office closed and gave him 48 hours to leave, state media said Wednesday."
+  },
+  {
+   "tag": "CHINA — MONEY",
+   "text": "The People's Bank of China ran 800 billion yuan of one-year MLF lending and 500 billion yuan of seven-day reverse repos on Wednesday to keep liquidity ample."
+  },
+  {
+   "tag": "HUAWEI",
+   "text": "A U.S. jury convicted Huawei of conspiracy to steal trade secrets and bank fraud, in the long-running case over its Iran business and technology taken from U.S. firms."
+  },
+  {
+   "tag": "SHEIN",
+   "text": "Shein will pay $100 million to settle FTC allegations over shipping times, suppressed reviews and deceptive cotton-origin claims; it did not admit liability."
+  },
+  {
+   "tag": "U.S. HOUSE",
+   "text": "Democrats clinched a House majority of at least 259 seats, their largest since 1990, as the final general-election results were settled."
+  },
+  {
+   "tag": "IOWA",
+   "text": "The U.S. Army prepared to detonate the nation's entire stockpile of lead azide — about 5 tons of degraded, unstable explosive — in Iowa on Wednesday."
+  },
+  {
+   "tag": "TÜRKIYE",
+   "text": "A Turkish Air Force AS-532 Cougar crashed on a training flight near Eskisehir on Tuesday, killing all five crew — the second fatal military helicopter crash in 12 days."
+  },
+  {
+   "tag": "STUDENTS",
+   "text": "U.S. campuses hosted about 1.146 million international students in 2025–26, down 3%; new enrolments fell 18% to about 228,000 and Chinese students 4% to about 254,000."
+  }
+ ],
+ "date_line": "Wednesday, November 25, 2026",
+ "edition": "World Edition",
+ "footer": "Sources: Reuters, AP, SCMP, FTC, PBOC via Cailian Press, CCTV, Arab News — full citations in SOURCES.md",
+ "lead": {
+  "body": [
+   "Yemen's Houthis said on Wednesday that they had attacked Saudi Arabia's Ras Tanura oil refinery and Riyadh's financial district, carrying a war that restarted in July into the two places the kingdom most needed to keep safe: its money and its oil.",
+   "The financial district attack, carried out in three phases on Tuesday, struck the 80-storey Public Investment Fund Tower, home to the sovereign wealth fund. Saudi civil defence said 11 people were wounded — Saudis, Indians, Nepalese and Egyptians among them — at least two of them critical with severe burns. It was the tower's second strike in days; the first, on November 19, hurt no one.",
+   "At Ras Tanura, spokesman Yahya Saree said the attack caused fires. The complex is Saudi Arabia's largest refinery, processing about 550,000 barrels a day, and a major crude export terminal. The coalition said air defences destroyed four drones over Ras Tanura on Wednesday.",
+   "Markets looked past the smoke: Brent opened 0.5% lower at $90.97 a barrel, as glut concerns outweighed disruption fears. That calm depends on the refinery still running."
+  ],
+  "byline": "By Staff Reports — Riyadh and Dubai",
+  "continued": "Continued on Page A6",
+  "deck": "Houthi strikes claim the capital's tallest tower and the kingdom's largest refinery in one campaign",
+  "headline": "Riyadh Is No Longer Behind the Front Line",
+  "image": "assets/lead.jpg",
+  "image_caption": "Illustration: the financial district tower and the Gulf coast refinery, the two targets named on Wednesday.",
+  "kicker": "SAUDI ARABIA — WAR"
+ },
+ "masthead": "THE GLOBAL HERALD",
+ "price": "Price $1.50",
+ "secondaries": [
+  {
+   "kicker": "MARKETS",
+   "head": "Asia's AI Rally Breaks in a Day",
+   "text": "Asian stocks tumbled on Wednesday as fresh U.S. tariff threats landed and the tech rebound fizzled. MSCI's Asia-Pacific index outside Japan fell 2.3%; South Korea dropped as much as 5.3%, Taiwan 5.1% and the Nikkei 2.9%. Nvidia gave back 5.9% after its chief executive's resignation and reinstatement, and Bitcoin slipped 1% to about $59,258."
+  },
+  {
+   "kicker": "TRADE",
+   "head": "Washington Readies a New Wall of Tariffs",
+   "text": "The Trump administration is poised to release a Section 301 probe into alleged excess industrial capacity among 16 major trading partners, including China and the EU, Reuters reported. New duties are expected on a wide range of goods, stacking onto second-term tariffs. Beijing, answering an EU safeguard move on hybrid cars, warned it reserved every WTO right."
+  },
+  {
+   "kicker": "CHINA",
+   "head": "A Fourth Politburo Seat Falls",
+   "text": "Shanghai party chief Chen Jining, a member of China's 24-member Politburo, is under investigation for suspected severe violations of discipline and law — the fourth member probed since 2025. Once tipped for the Standing Committee, he had appeared in public only days earlier. On Wednesday Shanghai's leadership pledged loyalty to Beijing in a front-page account of a late-night meeting."
+  },
+  {
+   "kicker": "INDONESIA",
+   "head": "Dozens Feared Trapped 100 Metres Down",
+   "text": "Rescuers in West Java searched on Wednesday for workers trapped since Monday in a flooded mine at Pongkor, 60 km south of Jakarta. The miners are stuck about 100 metres (328 ft) down, after heavy rains inundated the narrow access route. Local media put the number at 30. State miner Antam said the mine was unauthorised and outside its own operations."
+  }
+ ],
+ "stats": [
+  {
+   "label": "WOUNDED IN THE RIYADH TOWER STRIKE",
+   "n": "11"
+  },
+  {
+   "label": "BARRELS A DAY AT RAS TANURA, IN BPD",
+   "n": "550,000"
+  },
+  {
+   "label": "DRONES DOWNED OVER RAS TANURA, WED.",
+   "n": "4"
+  }
+ ],
+ "vol": "Vol. IX — No. 329"
+}
